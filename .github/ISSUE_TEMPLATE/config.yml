@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: nxus.SYSTEMS Documentation
+    url: https://docs.nxus.systems/
+    about: Read product documentation, SDK guides, and example walkthroughs.
+  - name: Commercial Website
+    url: https://nxus.systems/
+    about: Learn about plans, commercial offerings, and contact options.
