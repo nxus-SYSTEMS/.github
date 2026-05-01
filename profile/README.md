@@ -1,6 +1,6 @@
 ## nxus.SYSTEMS
 
-Infrastructure for AI providers, reasoning engines, and practical enterprise workflows.
+Developer infrastructure for provider-agnostic AI, reasoning engines, and CLI-first automation.
 
 We build developer tools for applications that need more than a single LLM client: provider-agnostic model access, local and cloud inference, rules, solvers, Bayesian reasoning, decision tables, and CLI-first automation.
 
@@ -16,10 +16,10 @@ We build developer tools for applications that need more than a single LLM clien
 
 | Project | Purpose |
 |---------|---------|
-| [**nxusKit**](https://github.com/nxus-SYSTEMS/nxusKit) | Multi-language SDK for LLM providers, CLIPS rule engines, Z3 constraint solving, Bayesian networks, ZEN decision tables, C ABI, and `nxuskit-cli` workflows. |
-| [**nxusKit Examples**](https://github.com/nxus-SYSTEMS/nxusKit-examples) | Production examples across Rust, Go, Python, and CLI/Bash for LLM patterns, rule engines, solvers, Bayesian networks, and decision tables. |
+| [**nxusKit**](https://github.com/nxus-SYSTEMS/nxusKit) | Provider-agnostic AI SDK for Rust, Go, Python, and C ABI: LLMs, local models, CLIPS rules, Z3 solvers, Bayesian networks, ZEN decision tables, and `nxuskit-cli`. |
+| [**nxusKit Examples**](https://github.com/nxus-SYSTEMS/nxusKit-examples) | Production nxusKit examples for Rust, Go, Python, and CLI/Bash: streaming, structured output, provider routing, local models, CLIPS, solvers, Bayesian networks, and ZEN. |
 | [**nxusKit Celerat Codex Plugin**](https://github.com/nxus-SYSTEMS/nxus-codex-plugins) | Codex Plugin marketplace that helps Codex implement nxusKit integrations, pick examples, prototype with `nxuskit-cli`, and explain Community vs. Pro boundaries before code changes. |
-| [**nxus Docs**](https://github.com/nxus-SYSTEMS/nxus-docs) | Public product documentation hosted at [docs.nxus.systems](https://docs.nxus.systems). |
+| [**nxus Docs**](https://github.com/nxus-SYSTEMS/nxus-docs) | Public docs for nxus.SYSTEMS: nxusKit SDK, examples, Codex Plugin guidance, licensing, API references, and CLI/Bash workflows. |
 
 ### Codex Plugin
 
@@ -33,7 +33,7 @@ Then install **nxusKit Celerat** from the Codex plugin directory. The v0.1 plugi
 
 ### Languages And Surfaces
 
-GitHub's automatic language chart is byte-weighted, so Rust is expected to dominate because the SDK core and many examples are Rust-heavy. The public project surface is broader:
+GitHub's automatic language widgets are intentionally compact: repository pages show byte-weighted Linguist breakdowns, while organization cards and sidebars may surface only primary languages. The public project surface is broader:
 
 - **Rust** - SDK core, wrappers, examples, and native integration work
 - **Go** - Go SDK package, service-oriented examples, and CLI-friendly integrations
@@ -47,6 +47,6 @@ GitHub's automatic language chart is byte-weighted, so Rust is expected to domin
 
 Core topics across public repositories include:
 
-`nxuskit` · `sdk` · `ai` · `llm` · `cli` · `rust` · `go` · `python` · `c-abi` · `clips` · `constraint-solver` · `bayesian-network` · `decision-tables` · `codex` · `codex-plugin` · `examples` · `docs`
+`nxuskit` · `sdk` · `ai` · `llm` · `cli` · `bash` · `rust` · `go` · `python` · `c-abi` · `clips` · `constraint-solver` · `bayesian-network` · `decision-tables` · `codex` · `codex-plugin` · `examples` · `docs`
 
 For commercial inquiries, use the contact form at [nxus.systems/contact](https://nxus.systems/contact).
