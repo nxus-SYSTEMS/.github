@@ -23,13 +23,9 @@ We build developer tools for applications that need more than a single LLM clien
 
 ### Codex Plugin
 
-Install nxusKit Celerat from the public Codex Plugin marketplace repository:
+[Install nxusKit Celerat](https://docs.nxus.systems/codex-plugins/install/) using the canonical guide and its published release pin.
 
-```bash
-codex plugin marketplace add nxus-SYSTEMS/nxus-codex-plugins --ref v0.1.0
-```
-
-Then install **nxusKit Celerat** from the Codex plugin directory. The v0.1 plugin is skills-only: no MCP server, app connector, lifecycle hook, telemetry, or automatic SDK installer.
+Celerat combines integration skills with a bundled local, read-only MCP discovery server for examples and recipes (Python 3.11+). It does not install the SDK. Plugin and SDK versions are independent; the published plugin does not establish SDK v2.0.0 qualification.
 
 ### Languages And Surfaces
 
